@@ -1,6 +1,7 @@
 # longest increasing subsequence
 # https://neetcode.io/problems/longest-increasing-subsequence/question
 # code by aveia@github
+# starred
 
 # TODO: improve it
 

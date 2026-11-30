@@ -1,6 +1,7 @@
 # min stack
 # https://neetcode.io/problems/minimum-stack/question
 # code by aveia@github
+# starred
 
 class MinStack:
 

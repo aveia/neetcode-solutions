@@ -1,6 +1,7 @@
 # minimum array end
 # https://neetcode.io/problems/minimum-array-end/question
 # code by aveia@github
+# starred
 
 class Solution:
     def minEnd(self, n: int, x: int) -> int:

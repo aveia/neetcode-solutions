@@ -1,6 +1,7 @@
 # maximum product subarray
 # https://neetcode.io/problems/maximum-product-subarray/question
 # code by aveia@github
+# starred
 
 class Solution:
     def maxProduct(self, nums: list[int]) -> int:

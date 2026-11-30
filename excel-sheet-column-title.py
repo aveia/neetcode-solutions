@@ -1,6 +1,7 @@
 # excel sheet column title
 # https://neetcode.io/problems/excel-sheet-column-title/question
 # code by aveia@github
+# starred
 
 # TODO: explain it
 

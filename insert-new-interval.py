@@ -1,6 +1,7 @@
 # insert interval
 # https://neetcode.io/problems/insert-new-interval/question
 # code by aveia@github
+# starred
 
 class Solution:
     def insert(self, intervals: list[list[int]], newInterval: list[int]) -> list[list[int]]:

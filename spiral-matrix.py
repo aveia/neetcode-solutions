@@ -1,6 +1,7 @@
 # spiral matrix
 # https://neetcode.io/problems/spiral-matrix/question
 # code by aveia@github
+# starred
 
 class Solution:
     # def spiralOrder(self, mtx: list[list[int]]) -> list[int]:

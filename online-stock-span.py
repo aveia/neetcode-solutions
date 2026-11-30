@@ -1,6 +1,7 @@
 # online stock span
 # https://neetcode.io/problems/online-stock-span/question
 # code by aveia@github
+# starred
 
 # TODO: make it nicer
 

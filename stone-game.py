@@ -1,6 +1,7 @@
 # stone game
 # https://neetcode.io/problems/stone-game/question
 # code by aveia@github
+# starred
 
 class Solution:
     # def stoneGame(self, piles: list[int]) -> bool:

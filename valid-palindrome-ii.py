@@ -1,6 +1,7 @@
 # valid palindrome ii
 # https://neetcode.io/problems/valid-palindrome-ii/question
 # code by aveia@github
+# starred
 
 # TODO: analyze complexity and improve solution
 

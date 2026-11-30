@@ -1,6 +1,7 @@
 # non-cyclical number
 # https://neetcode.io/problems/non-cyclical-number/question
 # code by aveia@github
+# starred
 
 class Solution:
     def isHappy(self, n: int) -> bool:

@@ -1,6 +1,7 @@
 # detect squares
 # https://neetcode.io/problems/count-squares/question
 # code by aveia@github
+# starred
 
 class CountSquares:
 

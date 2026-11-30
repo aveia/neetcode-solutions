@@ -1,6 +1,7 @@
 # car fleet
 # https://neetcode.io/problems/car-fleet/question
 # code by aveia@github
+# starred
 
 class Solution:
     # def carFleet(self, target: int, position: list[int], speed: list[int]) -> int:

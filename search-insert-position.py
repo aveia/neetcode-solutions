@@ -1,6 +1,7 @@
 # search insert position
 # https://neetcode.io/problems/search-insert-position/question
 # code by aveia@github
+# starred
 
 # TODO: explain both versions
 

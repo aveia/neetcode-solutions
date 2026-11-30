@@ -1,6 +1,7 @@
 # integer break
 # https://neetcode.io/problems/integer-break/question
 # code by aveia@github
+# starred
 
 # TODO: make it linear
 

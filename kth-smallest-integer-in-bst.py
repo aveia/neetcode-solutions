@@ -1,6 +1,7 @@
 # kth smallest integer in bst
 # https://neetcode.io/problems/kth-smallest-integer-in-bst/question
 # code by aveia@github
+# starred
 
 # Definition for a binary tree node.
 # class TreeNode:

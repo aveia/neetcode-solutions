@@ -1,6 +1,7 @@
 # unique paths
 # https://neetcode.io/problems/count-paths/question
 # code by aveia@github
+# starred
 
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:

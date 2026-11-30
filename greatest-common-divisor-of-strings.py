@@ -1,6 +1,7 @@
 # greatest common divisor of strings
 # https://neetcode.io/problems/greatest-common-divisor-of-strings/question
 # code by aveia@github
+# starred
 
 class Solution:
     def gcdOfStrings(self, str1: str, str2: str) -> str:

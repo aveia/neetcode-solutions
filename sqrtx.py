@@ -1,6 +1,7 @@
 # sqrt(x)
 # https://neetcode.io/problems/sqrtx/question
 # code by aveia@github
+# starred
 
 class Solution:
 

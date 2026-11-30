@@ -1,6 +1,7 @@
 # majority element
 # https://neetcode.io/problems/majority-element/question
 # code by aveia@github
+# starred
 
 # TODO: O(1) space
 

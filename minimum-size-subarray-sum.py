@@ -1,6 +1,7 @@
 # minimum size subarray sum
 # https://neetcode.io/problems/minimum-size-subarray-sum/question
 # code by aveia@github
+# starred
 
 # TODO: understand why it can't loop forever
 
