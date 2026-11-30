@@ -36,17 +36,17 @@ class Solution:
     #     return len(fleets)
 
     def carFleet(self, target: int, position: list[int], speed: list[int]) -> int:
+        qty_cars = len(position)
 
-        cars = sorted([
+        time2target = list(map(lambda t: t[1], sorted(
             (position[i], (target - position[i]) / speed[i])
-            for i in range(len(speed))
-        ])
+            for i in range(qty_cars))))
 
-        fleets = len(speed)
+        fleets = qty_cars
 
-        for i in range(len(speed) - 1, 0, -1):
-            if cars[i - 1][1] <= cars[i][1]:
-                cars[i - 1] = cars[i]
+        for i in range(qty_cars - 1, 0, -1):
+            if time2target[i - 1] <= time2target[i]:
+                time2target[i - 1] = time2target[i]
                 fleets -= 1
 
         return fleets
