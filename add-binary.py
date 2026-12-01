@@ -8,8 +8,7 @@ class Solution:
         a = a[::-1]
         b = b[::-1]
 
-        if len(b) < len(a):
-            a, b = b, a
+        a, b = sorted([a, b])
 
         a += '0' * (len(b) - len(a))
 

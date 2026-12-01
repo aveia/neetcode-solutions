@@ -13,7 +13,7 @@ class Solution:
                 return True
             if s[i] == s[j] and valid(i + 1, j - 1, skipped):
                 return True
-            if  not skipped and (valid(i + 1, j, True) or valid(i, j - 1, True)):
+            if not skipped and (valid(i + 1, j, True) or valid(i, j - 1, True)):
                 return True
             return False
 
