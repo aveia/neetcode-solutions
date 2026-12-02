@@ -13,7 +13,6 @@ class Solution:
     def goodNodes(self, root) -> int:
 
         def good(root, largest=None):
-
             if not root:
                 return 0
 

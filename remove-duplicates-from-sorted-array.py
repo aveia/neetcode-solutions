@@ -4,9 +4,8 @@
 
 class Solution:
     def removeDuplicates(self, nums: list[int]) -> int:
-        i, j = 0, 0
-        prev = None
-        for i, n in enumerate(nums):
+        j, prev = 0, None
+        for n in nums:
             if n != prev:
                 prev = nums[j] = n
                 j += 1

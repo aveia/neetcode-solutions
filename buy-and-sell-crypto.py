@@ -5,14 +5,14 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
 
-        ps = []
+        deltas = []
         for i in range(1, len(prices)):
-            ps.append(prices[i] - prices[i - 1])
+            deltas.append(prices[i] - prices[i - 1])
 
         m = 0
         cur = 0
-        for p in ps:
-            cur += p
+        for d in deltas:
+            cur += d
             if cur < 0:
                 cur = 0
             m = max(m, cur)

@@ -4,13 +4,10 @@
 
 class Solution:
     def longestCommonPrefix(self, strs: list[str]) -> str:
-        from functools import reduce
         prefix = ''
-        min_len = reduce(lambda a, b: min(a, len(b)), strs[1:], len(strs[0]))
+        min_len = min(map(len, strs))
         for i in range(min_len):
-            eq = reduce(lambda a, b: a and b,
-                    map(lambda x: x[i] == strs[0][i], strs[1:]),
-                    True)
+            eq = all(map(lambda s: s[i] == strs[0][i], strs))
             if eq:
                 prefix += strs[0][i]
             else:
