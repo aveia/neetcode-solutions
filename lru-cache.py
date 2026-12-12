@@ -10,7 +10,7 @@ class LRUCache:
 
     def sift_up(self, i):
         p = self.parent(i)
-        while i and i != p and self.heap[i] < self.heap[p]:
+        while i and self.heap[i] < self.heap[p]:
             self.heap_idx[self.heap[i][1]] = p
             self.heap_idx[self.heap[p][1]] = i
             self.heap[i], self.heap[p] = self.heap[p], self.heap[i]

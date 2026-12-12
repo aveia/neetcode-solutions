@@ -10,7 +10,7 @@ class LFUCache:
 
     def sift_up(self, i):
         p = self.parent(i)
-        while i and i != p and self.heap[i] < self.heap[p]:
+        while i and self.heap[i] < self.heap[p]:
             self.heap_idx[self.heap[i][2]] = p
             self.heap_idx[self.heap[p][2]] = i
             self.heap[i], self.heap[p] = self.heap[p], self.heap[i]
