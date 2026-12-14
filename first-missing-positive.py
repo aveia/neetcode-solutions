@@ -1,14 +1,13 @@
 # first missing positive
 # https://neetcode.io/problems/first-missing-positive/question
 # code by aveia@github
+# starred
 
 # TODO: improve it
 
 class Solution:
     def firstMissingPositive(self, nums: list[int]) -> int:
-        n = len(nums)
-
-        i, j = 0, 0
+        i, j, n = 0, 0, len(nums)
         for j in range(n):
             if 0 < nums[j] <= n:
                 nums[i] = nums[j]
@@ -16,27 +15,20 @@ class Solution:
             else:
                 n -= 1
 
-        nums = nums[:n]
-
         offset = -1
-        while nums and len(nums) + offset >= 0:
-            i = len(nums) + offset
-            x = nums[i]
-
-            if x > len(nums):
-                nums.pop()
-                continue
-
-            pos = x - 1
-            if nums[pos] != x:
-                nums[pos], nums[i] = nums[i], nums[pos]
-            elif pos != i:
-                nums.pop()
+        while (i := n + offset) >= 0:
+            pos = nums[i] - 1
+            if pos >= n: # outside range
+                n -= 1
+            elif nums[i] != nums[pos]:
+                nums[i], nums[pos] = nums[pos], nums[i]
+            elif pos != i: # found duplicate
+                n -= 1
             else:
                 offset -= 1
 
-        for i in range(len(nums)):
-            if i != nums[i] - 1:
+        for i in range(n):
+            if nums[i] != i + 1:
                 return i + 1
 
-        return len(nums) + 1
+        return n + 1
