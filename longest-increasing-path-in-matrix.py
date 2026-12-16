@@ -14,11 +14,9 @@ class Solution:
             return mtx[x][y] > mtx[i][j]
 
         def neighbors(i, j):
-            res = []
-            for x, y in [(i-1, j), (i+1, j), (i, j-1), (i, j+1)]:
+            for x, y in [(i - 1, j), (i + 1, j), (i, j - 1), (i, j + 1)]:
                 if larger(x, y, i, j):
-                    res.append((x, y))
-            return res
+                    yield (x, y)
 
         def dfs(i, j):
             nonlocal longest

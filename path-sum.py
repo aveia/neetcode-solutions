@@ -8,6 +8,7 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
+
 class Solution:
     def hasPathSum(self, root, targetSum: int) -> bool:
 

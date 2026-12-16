@@ -9,12 +9,10 @@ class Solution:
         qty = [None] * n
 
         def worse_rated_neighbors(i):
-            res = []
             if i - 1 >= 0 and ratings[i] > ratings[i - 1]:
-                res.append(i - 1)
+                yield i - 1
             if i + 1 < n and ratings[i] > ratings[i + 1]:
-                res.append(i + 1)
-            return res
+                yield i + 1
 
         def dfs(i):
             nonlocal qty

@@ -16,16 +16,14 @@ class Solution:
             return False
 
         def neighbors(i, j):
-            ns = []
             if i - 1 >= 0:
-                ns.append([i - 1, j])
+                yield [i - 1, j]
             if i + 1 < n:
-                ns.append([i + 1, j])
+                yield [i + 1, j]
             if j - 1 >= 0:
-                ns.append([i, j - 1])
+                yield [i, j - 1]
             if j + 1 < m:
-                ns.append([i, j + 1])
-            return ns
+                yield [i, j + 1]
 
         def find(i, j, w, visited):
             if not w:

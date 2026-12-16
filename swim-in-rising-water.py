@@ -9,9 +9,8 @@ class Solution:
         import heapq as hq
 
         def neighbors(i, j):
-            return list(
-                filter(lambda p: (0 <= p[0] < n) and (0 <= p[1] < n),
-                    [(i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)]))
+            return filter(lambda p: (0 <= p[0] < n) and (0 <= p[1] < n),
+                [(i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)])
 
         def adj(i, j, l):
             res = []
