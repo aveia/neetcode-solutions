@@ -1,17 +1,15 @@
 # majority element
 # https://neetcode.io/problems/majority-element/question
 # code by aveia@github
-# starred
-
-# TODO: O(1) space
 
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
-
-        from collections import defaultdict
-        count = defaultdict(int)
-
-        for n in nums:
-            count[n] += 1
-            if count[n] > len(nums) // 2:
-                return n
+        k, qty = 0, 0
+        for x in nums:
+            if x == k:
+                qty += 1
+            elif not qty:
+                k = x
+            else:
+                qty -= 1
+        return k
