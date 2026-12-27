@@ -24,10 +24,9 @@ class Solution:
             take_left = sign * piles[i] + score_diff(i + 1, j)
             take_right = sign * piles[j] + score_diff(i, j - 1)
 
-            if is_bob:
-                memo[i][j] = min(take_left, take_right)
-            else:
-                memo[i][j] = max(take_left, take_right)
+            fn = min if is_bob else max
+            memo[i][j] = fn(take_left, take_right)
+
             return memo[i][j]
 
         return score_diff(0, n - 1) > 0
